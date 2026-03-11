@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - خدمة التوصيل الفاخرة</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+            direction: rtl;
+        }
+        header {
+            background: #00695c;
+            color: #ffffff;
+            text-align: center;
+            padding: 35px 20px;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #004d40;
+            padding: 12px 0;
+            gap: 25px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #80cbc4;
+            transform: scale(1.1);
+        }
+        main {
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .delivery-card {
+            background: #ffffff;
+            max-width: 1000px;
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+            padding: 40px 30px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .delivery-card:hover {
+            transform: translateY(-5px);
+        }
+        .delivery-card h2 {
+            color: #00796b;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .delivery-card p {
+            color: #555555;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+        .images-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .images-container img {
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .images-container img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+        }
+        footer {
+            background: #00695c;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media(max-width:768px){
+            .images-container img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        خدمة التوصيل الفاخرة من وإلى الفندق - لوفينغ هومز
+    </header>
+    <nav>
+        <a href="الصفحة الرئيسية.html">الرئيسية</a>
+    <main>
+        <div class="delivery-card">
+            <h2>خدمة التوصيل المريحة والآمنة</h2>
+            <p>
+                نقدم خدمة التوصيل الفاخرة للكلاب من وإلى منازل العملاء لضمان الراحة والأمان. سيارات مجهزة خصيصاً لتوفير بيئة هادئة ومريحة للحيوانات مع متابعة فريقنا أثناء النقل لضمان سلامتهم. يمكنكم حجز الخدمة بسهولة عبر الموقع أو الاتصال بالفندق. هذه الخدمة تمنح كلابكم تجربة نقل مميزة وآمنة دون أي إجهاد.
+            </p>
+            <div class="images-container">
+                <img src="توصيل.webp" alt="سيارة التوصيل الفاخرة">
+                <img src="مازن حيوان.webp" alt="خدمة النقل المريحة">
+                <img src="متابعة مازن.webp" alt="المتابعة أثناء النقل">
+            </div>
+        </div>
+    </main>
+    <footer>
+        حقوق الطبع والنشر &copy; 2026 لوفينغ هومز
+    </footer>
+</body>
+</html>
